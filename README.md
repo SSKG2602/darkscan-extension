@@ -29,3 +29,5 @@ Or use emoji as placeholder — extension works without it.
 ## Free Tier Limits
 Gemini 1.5 Flash free tier: 15 requests/minute, 1500/day
 More than enough for personal use.
+
+you can find me : https://www.linkedin.com/in/shreyasshashi/
